@@ -1,0 +1,17 @@
+# GitHub Actions cache
+/.github/.cache
+
+# Docker cache
+docker/logs/
+docker/plugins/
+docker/postgres/
+
+.env
+pycache
+*. pyc
+.vscode/
+.idea/
+.DS_Store
+docker-compose.override.yml
+logs/
+venv/
